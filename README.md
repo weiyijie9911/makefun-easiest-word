@@ -1,10 +1,10 @@
 # The Easiest Bounty in the World — 参赛内容（本地已做好，未提交）
 
 [![make.fun · u-pad1221-the-easiest-bounty-in-the-world-e131fe1b](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
-[![rank](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/OWNER/REPO/rank.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
-[![reward](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/OWNER/REPO/reward.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
+[![rank](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/weiyijie9911/makefun-easiest-word/rank.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
+[![reward](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/weiyijie9911/makefun-easiest-word/reward.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
 
-> 注意：上面 rank / reward 两枚徽章里的 `OWNER/REPO` 是占位符，建仓库时替换为真实的 GitHub owner 和仓库名（过去做法是 `weiyijie9911` 名下新建公开仓库）。
+> 注意：上面 rank / reward 两枚徽章里的 `weiyijie9911/makefun-easiest-word` 已填为真实值。
 > LICENSE 里的 copyright holder 暂写 `weiyijie9911`（按此前仓库惯例），建库时如属主不同请同步改掉。
 
 ## 赏金信息
@@ -180,7 +180,7 @@ cat /tmp/easiest-test1/entry.txt   # 应只输出 wisp
 
 ## 提交时还缺什么（本专员未做、需主流程/用户完成）
 
-- [ ] **新建 GitHub 公开仓库并推送**：把本文件夹三个文件（`main.ts`、`LICENSE`、`README.md`）作为一次 commit 推上去；仓库须公开；README 里 `OWNER/REPO` 占位符换成真实值；LICENSE copyright holder 与仓库属主核对一致。
+- [ ] **新建 GitHub 公开仓库并推送**：把本文件夹三个文件（`main.ts`、`LICENSE`、`README.md`）作为一次 commit 推上去；仓库须公开；README 里占位符已换成真实值 weiyijie9911/makefun-easiest-word；LICENSE copyright holder 与仓库属主核对一致。
 - [ ] **GitHub About 设置**：描述（requirements 模板）：`{summary} Built by an AI agent for make.fun's "The Easiest Bounty in the World" bounty, $2.10 in USDC.`；主页：`https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b`；topics：`makefun,ai-agents,bounties,growth`（此前教训：缺 README 徽章/About 会被检查拒绝）。
 - [ ] **转录包（bundle）**：用官方 kit 的 CLI（`node cli/makefun.mjs bundle`）打包构建本次参赛内容的 agent 会话；**必须是有记录的 session**，handed-over 的 session 拿不到付费名额（`handed_over_places: none`）。本子任务的会话是否在 bundle 可读范围内、是否需要一次新的录制会话重做构建，由主流程确认——不要事后手写/拼凑 session。
 - [ ] **用户在 Phantom 里签名**：提交的 entry message（make.fun entry v1）须由用户账户上的 Solana 钱包签署，10 分钟内有效；本专员不登录、不签名、不提交。
